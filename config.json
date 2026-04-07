@@ -1,0 +1,36 @@
+{
+    "name": {
+        "zh-cn": "Gravity STCC4 CO2传感器",
+        "en": "Gravity STCC4 CO2 Sensor"
+    },
+    "description": {
+        "zh-cn": "Gravity STCC4 CO2传感器: 用于检测空气中的二氧化碳浓度",
+        "en": "Gravity STCC4 CO2 Sensor: Used to detect CO2 concentration in the air."
+    },
+    "author": "YeezB",
+    "email": "zibin.ye@dfrobot.com",
+    "license": "MIT",
+    "isBoard": false,
+    "color": "#228B22",
+    "id": "sen0678",
+    "platform": [
+        "win",
+        "mac",
+        "web",
+        "linux"
+    ],
+    "version": "0.0.1",
+    "asset": {
+        "arduinoC": {
+            "dir": "arduinoC/",
+            "main": "main.ts",
+            "dependencies": {},
+            "board": [
+                "arduino",
+                "esp32",
+                "microbit",
+                "esp32s3bit"
+            ]
+        }
+}
+}

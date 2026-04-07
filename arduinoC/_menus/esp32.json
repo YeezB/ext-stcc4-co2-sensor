@@ -1,0 +1,30 @@
+{
+    "address": {
+        "menu": [
+            [
+                "0x64",
+                "0x64"
+            ],
+            [
+                "0x65",
+                "0x65"
+            ]
+        ]
+    },
+    "data": {
+        "menu": [
+            [
+                "CO2 concentration (ppm)",
+                "co2Concentration"
+            ],
+            [
+                "temperature (°C)",
+                "temperature"
+            ],
+            [
+                "humidity (%RH)",
+                "humidity"
+            ]
+        ]
+    }
+}
